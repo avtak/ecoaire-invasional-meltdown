@@ -1,0 +1,284 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avtak.github.io/ecoaire-invasional-meltdown/schema/studies.schema.json",
+  "title": "H-O-C-E records for three studies of one hypothesis",
+  "description": "One hypothesis, the list of matrix rows (the paper's own definition, then H-O-C-E), and one record per study. Every value carries its status and its sources in the paper.",
+  "type": "object",
+  "required": ["hypothesis", "fields", "studies"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "page_convention": { "description": "How the page of every provenance entry is counted. One convention for the whole file.", "type": "string", "minLength": 1 },
+    "hypothesis": { "$ref": "#/$defs/hypothesis" },
+    "fields": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/field" } },
+    "studies": { "type": "array", "minItems": 3, "maxItems": 3, "items": { "$ref": "#/$defs/study" } }
+  },
+
+  "$defs": {
+    "status": {
+      "description": "placeholder = not filled yet. draft = filled, not yet checked against the paper by hand. checked = checked against the paper by hand.",
+      "enum": ["placeholder", "draft", "checked"]
+    },
+
+    "draftedBy": {
+      "description": "Who wrote the first version of the value, for example AI: Claude Fable 5.2 (Anthropic) or a person. Leave it out for a placeholder.",
+      "type": "string",
+      "minLength": 1
+    },
+
+    "check": {
+      "description": "Optional record of the hand check of one value against its source. confirmed = the value and its sources were right. corrected = they were changed during the check. rejected = the value does not hold and must be redone.",
+      "type": "object",
+      "required": ["checked_by", "result", "note"],
+      "additionalProperties": false,
+      "properties": {
+        "checked_by": { "description": "The person who checked the value.", "type": "string", "minLength": 1 },
+        "result": { "enum": ["confirmed", "corrected", "rejected"] },
+        "note": { "description": "What was checked or changed. Can be empty for confirmed.", "type": "string" }
+      }
+    },
+
+    "aiReview": {
+      "description": "Optional record of a change made by a second AI pass. It is not a hand check: the status stays as it was.",
+      "type": "object",
+      "required": ["by", "change"],
+      "additionalProperties": false,
+      "properties": {
+        "by": { "type": "string", "minLength": 1 },
+        "change": { "description": "What was changed and why.", "type": "string", "minLength": 1 }
+      }
+    },
+
+    "provenance": {
+      "description": "Where a value comes from in the paper: a list of sources. One value can have several, for example a text passage, a figure and a table. The list is empty while the value is a placeholder.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/source" }
+    },
+
+    "source": {
+      "description": "One place in the paper of the study that holds the value.",
+      "type": "object",
+      "required": ["kind", "page", "section", "figure_or_table", "quote"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "description": "What the source is.", "enum": ["text", "figure", "table"] },
+        "page": { "description": "Page of the published PDF, counted as page_convention says.", "type": ["integer", "string"] },
+        "section": { "description": "Section heading, for example Methods.", "type": "string", "minLength": 1 },
+        "figure_or_table": { "description": "For example Fig. 2 or Table 1. Null for a text passage.", "type": ["string", "null"] },
+        "quote": { "description": "Short quote, copied exactly from the paper: a passage, a caption or one table row. The validator allows at most 25 words. tools/quote_check.py checks it against the PDF.", "type": ["string", "null"], "maxLength": 300 },
+        "url": { "description": "Optional link to the passage, figure or table.", "type": ["string", "null"] }
+      },
+      "if": { "properties": { "kind": { "const": "text" } } },
+      "then": { "properties": { "quote": { "type": "string", "minLength": 1 } } },
+      "else": { "properties": { "figure_or_table": { "type": "string", "minLength": 1 } } }
+    },
+
+    "sourceRule": {
+      "description": "A placeholder has no source. Any other value must name at least one.",
+      "if": { "required": ["status"], "properties": { "status": { "const": "placeholder" } } },
+      "then": { "properties": { "provenance": { "maxItems": 0 } } },
+      "else": { "properties": { "provenance": { "minItems": 1 } } }
+    },
+
+    "sourcedValue": {
+      "description": "One value with its status and its sources.",
+      "type": "object",
+      "required": ["value", "status", "provenance"],
+      "properties": {
+        "value": { "type": "string", "minLength": 1 },
+        "status": { "$ref": "#/$defs/status" },
+        "drafted_by": { "$ref": "#/$defs/draftedBy" },
+        "check": { "$ref": "#/$defs/check" },
+        "ai_review": { "$ref": "#/$defs/aiReview" },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      },
+      "allOf": [
+        { "$ref": "#/$defs/sourceRule" },
+        {
+          "description": "A placeholder value starts with TODO. Any other value must not.",
+          "if": { "properties": { "status": { "const": "placeholder" } } },
+          "then": { "properties": { "value": { "pattern": "^TODO" } } },
+          "else": { "properties": { "value": { "not": { "pattern": "^TODO" } } } }
+        }
+      ]
+    },
+
+    "hypothesis": {
+      "type": "object",
+      "required": ["id", "name", "hik_definition", "hik_source", "original", "identifiers"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "hik_definition": {
+          "type": "object",
+          "required": ["text", "status"],
+          "additionalProperties": false,
+          "properties": {
+            "text": { "description": "The definition, copied exactly from the source.", "type": "string" },
+            "status": { "$ref": "#/$defs/status" },
+            "drafted_by": { "$ref": "#/$defs/draftedBy" },
+            "check": { "$ref": "#/$defs/check" },
+            "source": {
+              "description": "Where the definition was copied from. Needed once the definition is filled.",
+              "type": "object",
+              "required": ["url", "locator"],
+              "additionalProperties": false,
+              "properties": {
+                "url": { "type": "string" },
+                "locator": { "description": "The place inside the source, for example a field of a data file or a page.", "type": "string" }
+              }
+            }
+          },
+          "if": { "properties": { "status": { "const": "placeholder" } } },
+          "else": { "required": ["source"] }
+        },
+        "hik_source": {
+          "type": "object",
+          "required": ["url", "sheet"],
+          "additionalProperties": false,
+          "properties": { "url": { "type": "string" }, "sheet": { "type": "string" } }
+        },
+        "original": {
+          "type": "object",
+          "required": ["citation", "doi"],
+          "additionalProperties": false,
+          "properties": { "citation": { "type": "string" }, "doi": { "type": "string" } }
+        },
+        "identifiers": {
+          "description": "Identifiers of the hypothesis in Wikidata and in the Open Research Knowledge Graph (ORKG).",
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+
+    "field": {
+      "description": "One row of the comparison matrix.",
+      "type": "object",
+      "required": ["id", "group", "label", "orkg_property", "help"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[hoce]_[a-z_]+$" },
+        "group": { "description": "D (the paper's own definition of the hypothesis), H, O, C or E.", "enum": ["D", "H", "O", "C", "E"] },
+        "label": { "type": "string" },
+        "orkg_property": { "description": "Name of the matching ORKG property, if one exists.", "type": ["string", "null"] },
+        "help": { "type": "string" }
+      }
+    },
+
+    "study": {
+      "type": "object",
+      "required": ["id", "short_label", "citation", "hik", "values", "our_reading", "causal_graph"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z]+[0-9]{4}$" },
+        "short_label": { "type": "string" },
+        "citation": {
+          "type": "object",
+          "required": ["authors", "year", "title", "journal", "locator", "doi", "licence"],
+          "additionalProperties": false,
+          "properties": {
+            "authors": { "type": "string" },
+            "year": { "type": "integer" },
+            "title": { "type": "string" },
+            "journal": { "type": "string" },
+            "locator": { "description": "Volume, issue and article number.", "type": "string" },
+            "doi": { "type": "string", "pattern": "^10\\." },
+            "licence": { "type": "string" }
+          }
+        },
+        "hik": {
+          "description": "The study's row in the Hi-K expert sheet. Property names follow the ORKG comparison of this hypothesis.",
+          "type": "object",
+          "required": ["row", "stand_of_hypothesis", "type_of_interaction", "ecological_level_of_evidence", "lab_enclosure_field", "outcome_of_interaction"],
+          "additionalProperties": false,
+          "properties": {
+            "row": { "type": "integer", "minimum": 1 },
+            "stand_of_hypothesis": { "$ref": "#/$defs/stand" },
+            "type_of_interaction": { "type": "string" },
+            "ecological_level_of_evidence": { "type": "string" },
+            "lab_enclosure_field": { "type": "string" },
+            "outcome_of_interaction": { "description": "The cell text of the sheet column Outcome of interaction, copied exactly.", "type": "string" }
+          }
+        },
+        "values": {
+          "description": "One value per field id. The validator checks that every field has a value. h_definition holds the paper's own definition of invasional meltdown.",
+          "type": "object",
+          "additionalProperties": { "$ref": "#/$defs/sourcedValue" }
+        },
+        "our_reading": {
+          "description": "This repository's own reading of the evidence, shown next to the Hi-K verdict. value says why in a few sentences. evidence and stand stay null until the paper is read.",
+          "$ref": "#/$defs/sourcedValue",
+          "required": ["stand"],
+          "properties": {
+            "evidence": {
+              "description": "What the evidence in the paper does to the hypothesis, in the words of the task (E).",
+              "enum": ["supports", "contradicts", "neutral", "mixed", null]
+            },
+            "stand": {
+              "description": "The same reading on the Hi-K scale, so the app can flag a difference: supports = Supported, contradicts = Questioned, neutral or mixed = Undecided.",
+              "anyOf": [{ "$ref": "#/$defs/stand" }, { "type": "null" }]
+            },
+            "hik_note": { "description": "One or two sentences on how the reading relates to the Hi-K verdict.", "type": "string" }
+          }
+        },
+        "causal_graph": { "$ref": "#/$defs/causalGraph" }
+      }
+    },
+
+    "stand": { "enum": ["Supported", "Undecided", "Questioned"] },
+
+    "causalGraph": {
+      "description": "The study's causal claim as a small graph with a fixed layout. Each node names its own place, so nothing is computed.",
+      "type": "object",
+      "required": ["nodes", "edges"],
+      "additionalProperties": false,
+      "properties": {
+        "nodes": { "type": "array", "minItems": 2, "maxItems": 8, "items": { "$ref": "#/$defs/node" } },
+        "edges": { "type": "array", "items": { "$ref": "#/$defs/edge" } }
+      }
+    },
+
+    "node": {
+      "type": "object",
+      "required": ["id", "role", "column", "row", "construct", "indicator", "status", "provenance"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "role": {
+          "description": "Several nodes can share a role. interaction is a node for two causes that act together.",
+          "enum": ["cause", "mechanism", "effect", "moderator", "interaction"]
+        },
+        "label": { "description": "Optional short name, for example a species. Needed when two nodes share a role.", "type": "string", "minLength": 1, "maxLength": 40 },
+        "column": { "description": "Place in the drawing, counted from the left. 0 is the first column.", "type": "integer", "minimum": 0, "maximum": 3 },
+        "row": { "description": "Place in the drawing, counted from the top. 0 is the first row.", "type": "integer", "minimum": 0, "maximum": 3 },
+        "construct": { "description": "The idea the node stands for (meaning).", "type": "string", "minLength": 1 },
+        "indicator": { "description": "The variable the study measured for it (measurement).", "type": "string", "minLength": 1 },
+        "status": { "$ref": "#/$defs/status" },
+        "drafted_by": { "$ref": "#/$defs/draftedBy" },
+        "check": { "$ref": "#/$defs/check" },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      },
+      "allOf": [{ "$ref": "#/$defs/sourceRule" }]
+    },
+
+    "edge": {
+      "description": "One link from a node to a node. Two nodes can have several links, also in opposite directions.",
+      "type": "object",
+      "required": ["from", "to", "sign", "tested"],
+      "additionalProperties": false,
+      "properties": {
+        "from": { "type": "string" },
+        "to": { "type": "string" },
+        "sign": { "description": "+ raises, - lowers, 0 no effect, ? not filled yet.", "enum": ["+", "-", "0", "?"] },
+        "label": { "description": "Optional stage or condition under which the link holds, in one or two words.", "type": "string", "minLength": 1, "maxLength": 18 },
+        "tested": { "description": "true if the study tested this link, false if it assumed it, null if not filled yet.", "type": ["boolean", "null"] },
+        "status": { "description": "Needed once the edge has a sign. The validator checks this.", "$ref": "#/$defs/status" },
+        "drafted_by": { "$ref": "#/$defs/draftedBy" },
+        "check": { "$ref": "#/$defs/check" },
+        "provenance": { "description": "Sources of the link and its sign. At least one once the edge has a sign.", "$ref": "#/$defs/provenance" }
+      }
+    }
+  }
+}

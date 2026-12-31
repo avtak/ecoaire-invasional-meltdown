@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invasional meltdown in three freshwater studies</title>
+  <meta name="description" content="Compare how three freshwater studies read, measure and test the invasional meltdown hypothesis. Every value links to its source in the paper.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#matrix">Skip to the comparison</a>
+
+  <header class="site-header">
+    <h1>Invasional meltdown in three freshwater studies</h1>
+    <p class="lead">
+      This app compares how three freshwater studies read, measure and test one hypothesis.
+      Select any cell or graph node to see where its value comes from in the paper.
+      Filter the comparison by study or by difference, then share the link in the address bar.
+    </p>
+    <p id="draft-banner" class="draft-banner" hidden></p>
+    <p id="load-error" class="load-error" role="alert" hidden></p>
+  </header>
+
+  <nav class="site-nav" aria-label="Sections">
+    <a href="#overview">1. Overview</a>
+    <a href="#matrix">2. Comparison</a>
+    <a href="#graphs">3. Causal claims</a>
+  </nav>
+
+  <main>
+    <!-- View 1: the hypothesis and the rule used to compare the studies. -->
+    <section id="overview" aria-labelledby="overview-title">
+      <h2 id="overview-title">1. Overview</h2>
+
+      <div class="columns">
+        <div class="col-stack">
+          <div class="panel">
+            <h3>The hypothesis</h3>
+            <div id="hypothesis"></div>
+          </div>
+
+          <div class="panel">
+            <h3>The four parts: H-O-C-E</h3>
+            <dl class="hoce-list">
+              <div class="hoce-item"><dt>H: Hypothesis</dt><dd>What does the study claim?</dd></div>
+              <div class="hoce-item"><dt>O: Operationalization</dt><dd>How is the claim tested? Which variables are measured?</dd></div>
+              <div class="hoce-item"><dt>C: Context</dt><dd>Which ecological or experimental conditions matter?</dd></div>
+              <div class="hoce-item"><dt>E: Evidence</dt><dd>Does the evidence support the hypothesis, contradict it, or neither?</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="col-stack">
+          <div class="panel">
+            <h3>Meaning or measurement?</h3>
+            <p>
+              Two studies can differ in what they mean by the hypothesis, or only in how they measure it.
+              To tell these apart, each study's claim is split into five parts:
+              <strong>cause</strong>, <strong>effect</strong>, <strong>direction</strong>,
+              <strong>scope</strong> and <strong>comparison group</strong>.
+            </p>
+            <p>
+              A <dfn>construct</dfn> is the idea a study is about.
+              An <dfn>indicator</dfn> is the variable the study measures for that idea.
+            </p>
+            <p class="claim-formula">
+              The five parts fill one sentence: compared with <strong>[comparison group]</strong>,
+              <strong>[cause]</strong> changes <strong>[effect]</strong>, <strong>[one way or both ways]</strong>,
+              at the level of <strong>[scope]</strong>.
+            </p>
+            <ul class="rule-list">
+              <li>
+                <span class="tag tag-meaning">Meaning difference</span>
+                The two claims need different concepts in this part.
+              </li>
+              <li>
+                <span class="tag tag-measurement">Measurement difference</span>
+                The concept is the same, but the studies observe it in a different way:
+                another indicator, another design, laboratory or field.
+              </li>
+            </ul>
+            <p>
+              Opposite results are not a difference in meaning. They belong to Evidence.
+              The place and the conditions of a study belong to Context.
+            </p>
+            <p>
+              Reciprocity means that two species help each other. It is one value of direction.
+              It counts as a meaning difference only when the paper's tested hypothesis claims it.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h3>Status of a value</h3>
+            <ul class="rule-list status-legend">
+              <li><span class="status status-placeholder">Placeholder</span> Not filled yet.</li>
+              <li><span class="status status-draft">Draft</span> Filled, not yet checked against the paper by hand.</li>
+              <li><span class="status status-checked">Checked</span> Checked against the paper by hand.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <h3>The three pairs</h3>
+      <p>
+        Each card counts in how many of the five parts the two studies differ, in meaning and in measurement.
+        Open the details to see the reason for each part.
+      </p>
+      <div id="pairs" class="pairs"></div>
+    </section>
+
+    <!-- View 2: the H-O-C-E matrix. Built by js/matrix.js. -->
+    <section id="matrix" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">2. Comparison of the three studies</h2>
+      <p>
+        One column per study, one row per property. Select a cell to open its sources.
+        The first row holds each paper's own definition of invasional meltdown.
+        Rows marked ORKG use a property name from the Open Research Knowledge Graph.
+        Hi-K is the Hi Knowledge project, whose experts coded each study.
+      </p>
+      <form id="matrix-controls" class="controls" aria-label="Filters for the comparison">
+        <fieldset>
+          <legend>Studies shown</legend>
+          <div id="study-filter"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Rows shown</legend>
+          <label><input type="checkbox" id="diff-only"> Only rows where the studies differ</label>
+          <span class="help">
+            A row counts when a pair comparison marks it as a
+            <span class="tag tag-meaning">Meaning difference</span> or a
+            <span class="tag tag-measurement">Measurement difference</span>
+          </span>
+        </fieldset>
+      </form>
+      <p id="matrix-status" class="note" role="status"></p>
+      <div id="matrix-table" class="scroll-x" role="region" aria-labelledby="matrix-title" tabindex="0"></div>
+    </section>
+
+    <!-- View 3: one causal claim graph per study. Built by js/graphs.js. -->
+    <section id="graphs" aria-labelledby="graphs-title">
+      <h2 id="graphs-title">3. Causal claims</h2>
+      <p>
+        Each graph shows one study's claim, read from left to right. Every node has two parts.
+        Select a node to open its sources.
+      </p>
+      <ul class="legend" aria-label="Legend">
+        <li><span class="swatch swatch-construct"></span> Construct (meaning): rounded box, solid line</li>
+        <li><span class="swatch swatch-indicator"></span> Measured indicator (measurement): square box, dashed line</li>
+        <li><span class="swatch swatch-edge-tested"></span> Link tested by the study</li>
+        <li><span class="swatch swatch-edge-assumed"></span> Link assumed or not filled yet</li>
+        <li>Sign on a link: + raises, &minus; lowers, 0 no effect, ? not filled yet</li>
+        <li>Words next to a sign: the stage or condition under which the link holds</li>
+        <li>Two nodes can have several links. They run side by side, one arrow per direction</li>
+      </ul>
+      <div id="graph-list"></div>
+    </section>
+  </main>
+
+  <!-- View 4: the source drawer. Opened by js/drawer.js for any cell or node. -->
+  <dialog id="drawer" class="drawer" closedby="any" aria-labelledby="drawer-kicker drawer-title">
+    <div class="drawer-head">
+      <div class="drawer-heading">
+        <p id="drawer-kicker" class="drawer-kicker"></p>
+        <h2 id="drawer-title">Source</h2>
+      </div>
+      <div class="drawer-actions">
+        <span class="copy">
+          <button type="button" id="drawer-copy-link" class="copy-button">Copy link</button>
+          <span class="copy-tip" role="status"></span>
+        </span>
+        <button type="button" id="drawer-close" class="drawer-close">Close</button>
+      </div>
+    </div>
+    <div id="drawer-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p>
+      Data: <a href="data/studies.json">studies.json</a>,
+      <a href="data/comparisons.json">comparisons.json</a>.
+      Schemas: <a href="schema/studies.schema.json">studies.schema.json</a>,
+      <a href="schema/comparisons.schema.json">comparisons.schema.json</a>.
+      Code and method: <a href="https://github.com/avtak/ecoaire-invasional-meltdown">GitHub repository</a>.
+    </p>
+  </footer>
+
+  <noscript><p class="load-error">This app needs JavaScript to load its data.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Papers and private working files stay out of this public repository.
+*.pdf
+.env
+sources/
+notes/
+private/
+__pycache__/
+.DS_Store

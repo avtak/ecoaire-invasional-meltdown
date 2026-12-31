@@ -1,0 +1,3208 @@
+{
+  "$schema": "../schema/studies.schema.json",
+  "page_convention": "Every page in a provenance entry is the page number of the PDF file, counted from 1. In all three papers it is also the page number printed on the page.",
+  "hypothesis": {
+    "id": "invasional-meltdown",
+    "name": "Invasional meltdown",
+    "hik_definition": {
+      "text": "The presence of non-native species in an ecosystem facilitates invasion by additional species, increasing their likelihood of survival or ecological impact.",
+      "status": "checked",
+      "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+      "source": {
+        "url": "https://v2020.hi-knowledge.org/invasion-biology/json/Biology_v1.json",
+        "locator": "Data file of the Hi-K portal, list descr1, entry with id IM. Read on 2026-12-15."
+      },
+      "check": {
+        "checked_by": "Hassan Hassanzadeh Aliabadi",
+        "result": "confirmed",
+        "note": "Verified against the Hi Knowledge portal IM popup."
+      }
+    },
+    "hik_source": {
+      "url": "https://v2020.hi-knowledge.org/invasion-biology/",
+      "sheet": "Hi-K_Invasional_meltdown.xlsx"
+    },
+    "original": {
+      "citation": "Simberloff D, Von Holle B (1999) Biological Invasions 1:21-32",
+      "doi": "10.1023/A:1010086329619"
+    },
+    "identifiers": {
+      "wikidata": "Q115322315",
+      "orkg_resource": "R595475",
+      "orkg_comparison": "R761065"
+    }
+  },
+  "fields": [
+    {
+      "id": "h_definition",
+      "group": "D",
+      "label": "Definition of invasional meltdown in the paper",
+      "orkg_property": null,
+      "help": "What the paper itself says invasional meltdown is."
+    },
+    {
+      "id": "h_statement",
+      "group": "H",
+      "label": "Hypothesis in the paper's own words",
+      "orkg_property": null,
+      "help": "How the paper itself states the hypothesis."
+    },
+    {
+      "id": "h_cause",
+      "group": "H",
+      "label": "Cause",
+      "orkg_property": null,
+      "help": "The construct the paper treats as the cause."
+    },
+    {
+      "id": "h_effect",
+      "group": "H",
+      "label": "Effect",
+      "orkg_property": null,
+      "help": "The construct the paper treats as the effect."
+    },
+    {
+      "id": "h_direction",
+      "group": "H",
+      "label": "Direction",
+      "orkg_property": null,
+      "help": "One-way or reciprocal. Reciprocal means the two species help each other."
+    },
+    {
+      "id": "h_scope",
+      "group": "H",
+      "label": "Scope",
+      "orkg_property": null,
+      "help": "The level and range the claim covers, for example individual, population or community."
+    },
+    {
+      "id": "h_comparison",
+      "group": "H",
+      "label": "Comparison group",
+      "orkg_property": null,
+      "help": "What the claim is compared against."
+    },
+    {
+      "id": "o_method",
+      "group": "O",
+      "label": "Research method",
+      "orkg_property": "Research Method",
+      "help": "Study design, for example experiment or survey."
+    },
+    {
+      "id": "o_cause_indicator",
+      "group": "O",
+      "label": "Indicator for the cause",
+      "orkg_property": null,
+      "help": "The variable measured or set for the cause."
+    },
+    {
+      "id": "o_effect_indicator",
+      "group": "O",
+      "label": "Indicator for the effect",
+      "orkg_property": null,
+      "help": "The variable measured for the effect."
+    },
+    {
+      "id": "o_test",
+      "group": "O",
+      "label": "Test or analysis",
+      "orkg_property": null,
+      "help": "The comparison or statistical test that decides the result."
+    },
+    {
+      "id": "c_habitat",
+      "group": "C",
+      "label": "Habitat",
+      "orkg_property": "Habitat",
+      "help": "The type of water body."
+    },
+    {
+      "id": "c_species",
+      "group": "C",
+      "label": "Investigated species",
+      "orkg_property": "Investigated species",
+      "help": "The species in the study and their role."
+    },
+    {
+      "id": "c_location",
+      "group": "C",
+      "label": "Location",
+      "orkg_property": "Continent",
+      "help": "Where the study was done."
+    },
+    {
+      "id": "c_conditions",
+      "group": "C",
+      "label": "Conditions that matter",
+      "orkg_property": null,
+      "help": "Conditions the paper says change the result."
+    },
+    {
+      "id": "e_result",
+      "group": "E",
+      "label": "Reported result",
+      "orkg_property": null,
+      "help": "The main result, with its figure or table."
+    },
+    {
+      "id": "e_conclusion",
+      "group": "E",
+      "label": "Authors' conclusion on the hypothesis",
+      "orkg_property": null,
+      "help": "What the authors say the result means for the hypothesis."
+    }
+  ],
+  "studies": [
+    {
+      "id": "burlakova2014",
+      "short_label": "Burlakova et al. 2014",
+      "citation": {
+        "authors": "Burlakova LE et al.",
+        "year": 2014,
+        "title": "Competitive replacement of invasive congeners may relax impact on native species: Interactions among zebra, quagga, and native unionid mussels",
+        "journal": "PLoS ONE",
+        "locator": "9(12): e114926",
+        "doi": "10.1371/journal.pone.0114926",
+        "licence": "Public domain"
+      },
+      "hik": {
+        "row": 156,
+        "stand_of_hypothesis": "Questioned",
+        "type_of_interaction": "A = B",
+        "ecological_level_of_evidence": "Population",
+        "lab_enclosure_field": "Field",
+        "outcome_of_interaction": "Abundance and or Density"
+      },
+      "values": {
+        "h_definition": {
+          "value": "The paper equates invasional meltdown with a superadditive joint effect of several invaders. It sets it against \"invasional interference\", where two invaders harm each other and the joint effect is subadditive. It opens with positive interactions among invaders that raise their survival and their impact.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "what kind of interactions - additive, superadditive (‘‘invasional meltdown’’), or subadditive (‘‘invasional interference’’) will occur"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "Positive interactions among invaders that may enhance their probability of survival and thus cause a greater impact on the recipient community"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "two invaders impact each other negatively (‘‘invasional interference’’) and thus reduce invasion success and potentially the overall effect on the native ecosystem"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_statement": {
+          "value": "The paper tests two hypotheses of its own: (1) the two dreissenid species differ in how strongly they infest native unionid mussels, and (2) unionid species differ in their resistance to infestation. Neither names invasional meltdown. The link to it is made in the introduction and the conclusions.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "(1) dreissenid species differ in their intensity of unionid infestation, and (2) unionid species, depending on taxonomy or life history, differ in their resistance"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_cause": {
+          "value": "Which dreissenid species dominates a water body: zebra mussel or quagga mussel. Behind it stands the replacement of zebra mussels by quagga mussels through competition, which the paper takes from earlier work.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "the impact of the ongoing replacement of zebra mussels with quagga mussels on unionids has not been investigated"
+            },
+            {
+              "kind": "text",
+              "page": 12,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "In many waterbodies where both zebra and quagga mussels co-occur, quagga mussels eventually outcompete zebra mussels"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_effect": {
+          "value": "Impact of the invaders on native unionid mussels, read as the level of dreissenid infestation on unionid shells.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "the strong link between the level of infestation and mortality suggests that infestation intensity directly relates to the impact"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_direction": {
+          "value": "No positive effect between the two invaders is claimed. The link between them is negative and one-way (quagga mussels outcompete zebra mussels), and the expected joint impact on natives is lower, not higher.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 12,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "In many waterbodies where both zebra and quagga mussels co-occur, quagga mussels eventually outcompete zebra mussels"
+            },
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "The decrease in unionid infestation that accompanied the competitive replacement of zebra with quagga mussels may result in reduced overall impact on unionid community"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_scope": {
+          "value": "Populations and the community of native unionids (26 species) in the nearshore waters of a whole lake region, 25 years after the invasion. A field pattern across water bodies.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "we collected infestation data for over 4000 unionids from 26 species at 198 nearshore sites in lakes Erie, Ontario, and St. Clair"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "in the nearshore waters of the lower Great Lakes region 25 years after the dreissenid invasion"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "h_comparison": {
+          "value": "Water bodies dominated by zebra mussels against water bodies dominated by quagga mussels, and the 2011-2012 values against data from 1990 and 1992, when zebra mussels dominated. No group is free of invaders. Three inland lakes hold zebra mussels only and are pooled with the zebra-dominated waters. No lake holds quagga mussels only.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "unionids collected in waterbodies dominated with either zebra or quagga mussels"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "we compared current data with those collected from nearby sites in western Lake Erie in 1990"
+            },
+            {
+              "kind": "table",
+              "page": 10,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "Table 3. Average ratio Dreissena spp. weight: host unionid weight for unionid species collected in waterbodies dominated by different Dreissena species."
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": null,
+              "quote": "waterbodies colonized by zebra mussel alone [63]: three inland lakes in Michigan"
+            },
+            {
+              "kind": "text",
+              "page": 15,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "more research in lakes invaded only by quagga mussels are needed to validate that hypothesis"
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Fable 5.2 (Anthropic), second pass",
+            "change": "Added that three inland lakes (Burt, Douglas, Paradise) hold zebra mussels only, with two sources. The draft implied every water body held a mix of both invaders; the paper says these lakes were colonized by zebra mussel alone and that no quagga-only lake was sampled."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "o_method": {
+          "value": "Observational field survey: unionids collected by hand at standard sites in 2011-2012, compared with published data from the early 1990s. No experiment.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": null,
+              "quote": "Sampling for unionids in each site was performed by hand collection by wading in shallow water, snorkel (up to 1.5 m depth), and SCUBA"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "compared those results to studies from the early 1990s"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "o_cause_indicator": {
+          "value": "Share of zebra mussels in the dreissenid abundance of each water body, taken from published sources. Lakes Erie and Ontario count as quagga-dominated; Lake St. Clair, the Detroit River and three inland lakes as zebra-dominated. The cause is observed, not set by the researchers.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": null,
+              "quote": "Quagga mussels were the lake-wide dominant species in benthic dreissenid communities of lakes Erie and Ontario"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": null,
+              "quote": "zebra mussels constituted 90% of Dreissena spp. in Lake St. Clair and the Detroit River"
+            },
+            {
+              "kind": "table",
+              "page": 5,
+              "section": "Results (table printed among the Methods pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Table 1. Infestation of unionids by Dreissena spp. in the waterbodies surveyed in 2011–2012."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "o_effect_indicator": {
+          "value": "Four infestation measures: share of unionids with live attached dreissenids, share with signs of past infestation, share now uninfested among those, and the wet weight ratio of attached dreissenids to host (D/U). Also the number and weight of each dreissenid species per host.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "Infestation levels were assessed as the proportion of unionids (1) with live dreissenids on their shells (prevalence of infestation), (2) with past infestation"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "calculated the ratio of the Dreissena spp. wet weight from the host unionid weight (D/U)"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "o_test": {
+          "value": "t-tests on logit-transformed location means between zebra- and quagga-dominated water bodies; one-way ANOVA among water bodies; Friedman ANOVA across the three groups in time; linear models and two-way ANOSIM for host species, tribe and life strategy.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "using two-sided t-tests on logit-transformed means calculated per each location"
+            },
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "2011–2012 data from zebra mussel-dominated waterbodies, using a Friedman ANOVA"
+            },
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Materials and Methods, Data Analysis",
+              "figure_or_table": null,
+              "quote": "we applied a two-way Analysis of Similarities (ANOSIM)"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "c_habitat": {
+          "value": "Shallow nearshore waters of large lakes and waters joined to them: river mouths, fringing wetlands, drowned river-mouth lakes, ponds and marshes. Plus three inland lakes.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Materials and Methods",
+              "figure_or_table": null,
+              "quote": "nearshore areas, mouths of tributary rivers, fringing wetlands, drowned river-mouth lakes, ponds, and marshes in the coastal zone of the lower Great Lakes"
+            },
+            {
+              "kind": "figure",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": "Fig. 1",
+              "quote": "Fig. 1. Map of sampling locations surveyed in 2011–2012."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "c_species": {
+          "value": "Two invaders: zebra mussel (Dreissena polymorpha) and quagga mussel (D. rostriformis bugensis). Natives: unionid mussels (family Unionidae), 4329 animals of 26 species.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "infestation rates of unionids by zebra (Dreissena polymorpha) and quagga (D. rostriformis bugensis) mussels"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "A total of 4329 individual unionids of 26 species were collected from nearshore waters in the lower Great Lakes region"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "c_location": {
+          "value": "North America, lower Great Lakes region: lakes Erie, Ontario and St. Clair, the Detroit River, and three inland lakes in Michigan (Burt, Douglas, Paradise). Sampled in 2011-2012.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "unionids living in lakes Erie, Ontario, and St. Clair, the Detroit River, and three inland lakes in Michigan"
+            },
+            {
+              "kind": "figure",
+              "page": 4,
+              "section": "Materials and Methods",
+              "figure_or_table": "Fig. 1",
+              "quote": "Fig. 1. Map of sampling locations surveyed in 2011–2012."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "c_conditions": {
+          "value": "The dominant dreissenid species matters more than the unionid species, its tribe or its life strategy, and more than the time since invasion. The authors add that dreissenid densities have probably fallen overall, and that they sampled only unionids that survived the invasion.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 12,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "the effect of dreissenid species replacement on the level of unionid infestation exceeds the effect of time since dreissenid invasion"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "effects of dreissenid species were much more important than species-specific differences in unionids"
+            },
+            {
+              "kind": "text",
+              "page": 12,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "the overall dreissenid densities in these waterbodies have likely declined over the past decade"
+            },
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "we tested these hypotheses on the species that have largely survived the Dreissena invasion"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "e_result": {
+          "value": "All four infestation measures differ between zebra- and quagga-dominated water bodies (Fig. 2). About a third of unionids were infested in the quagga-dominated lakes Erie and Ontario, against 46% to more than 90% in zebra-dominated waters, and the weight ratio of attached dreissenids to host was about ten times higher under zebra mussels (Table 1). Where both species occurred, about twice as many zebra as quagga mussels sat on a host (Table 2). Even in the quagga-dominated lakes, zebra mussels made up most of the attached weight: 93% in Erie and 87% in Ontario (Table 2), although they are only 5% and 1% of the dreissenids there (Table 1). The weight ratio per host species also differed across three groups in time: zebra-dominated waters in 1990-1992, zebra-dominated waters in 2011-2012 and quagga-dominated lakes in 2011-2012 (P = 0.028, Table 3). The old ratios use dry weight and the new ones wet weight, so the size of this change is not exact. Unionid species, tribe and life strategy made no significant difference (Fig. 3).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The differences between zebra mussel- and quagga mussel-dominated waterbodies were significant for all infestation parameters"
+            },
+            {
+              "kind": "figure",
+              "page": 9,
+              "section": "Results",
+              "figure_or_table": "Fig. 2",
+              "quote": "Fig. 2. Infestation of unionids in waterbodies dominated by zebra or quagga mussels."
+            },
+            {
+              "kind": "table",
+              "page": 5,
+              "section": "Results (table printed among the Methods pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Table 1. Infestation of unionids by Dreissena spp. in the waterbodies surveyed in 2011–2012."
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "Only a third of all unionids collected in lakes dominated by quagga mussels (lakes Erie and Ontario) were infested by dreissenids"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The average D/U ratio in zebra mussel dominated waterbodies was an order of magnitude higher than in quagga mussel-dominated lakes"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The mean number of zebra mussels per host unionid was approximately twice that of quagga mussels"
+            },
+            {
+              "kind": "table",
+              "page": 10,
+              "section": "Results",
+              "figure_or_table": "Table 2",
+              "quote": "Table 2. Numbers and wet weight of all attached dreissenids"
+            },
+            {
+              "kind": "figure",
+              "page": 11,
+              "section": "Results",
+              "figure_or_table": "Fig. 3",
+              "quote": "Fig. 3. Infestation parameters of unionids by species collected from waterbodies dominated by zebra or quagga mussels."
+            },
+            {
+              "kind": "table",
+              "page": 10,
+              "section": "Results",
+              "figure_or_table": "Table 2",
+              "quote": "Proportion D. polymorpha wet weight of total dreissenid weight"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "D/U ratio by unionid species differed significantly not only among samples collected from lakes dominated by either quagga or zebra mussels in 2011–2012"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "but also among samples collected in western Lake Erie in 1990–1993 when it was dominated by zebra mussels"
+            },
+            {
+              "kind": "table",
+              "page": 10,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "total dry weight was used."
+            },
+            {
+              "kind": "table",
+              "page": 10,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "total wet weight was used."
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added the comparison over time (P = 0.028, Table 3) with its change of weight unit, and the share of zebra mussels in the attached weight (Table 2)."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        },
+        "e_conclusion": {
+          "value": "The authors conclude that the replacement of zebra by quagga mussels goes with lower infestation and may reduce the overall impact on native unionids. They place this on the subadditive side, not the meltdown side, and say the size of the effect still has to be measured. Where zebra mussels are already present, they think it unlikely that a later quagga mussel invasion greatly increases the net impact.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "The decrease in unionid infestation that accompanied the competitive replacement of zebra with quagga mussels may result in reduced overall impact on unionid community"
+            },
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "as infestation accounts for a large part, but not all of the impact [22], the magnitude of such effects remains to be evaluated"
+            },
+            {
+              "kind": "text",
+              "page": 15,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "we predict a lower unionid infestation, and thus perhaps lesser impact when the quagga mussel is the sole dreissenid invader"
+            },
+            {
+              "kind": "text",
+              "page": 14,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "unlikely that the subsequent invasion of quagga mussels will greatly increase the"
+            },
+            {
+              "kind": "text",
+              "page": 15,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "net impact on unionid community"
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added the sentence on a later quagga mussel invasion. It starts on page 14 and ends on page 15, so it has two sources."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Burlakova et al. (2014) PDF."
+          }
+        }
+      },
+      "our_reading": {
+        "evidence": "contradicts",
+        "stand": "Questioned",
+        "value": "One invader replacing the other goes with a lower, not a higher, impact on the natives. That is the opposite of the greater-than-additive joint impact the paper calls meltdown, but the link between the two invaders is taken from earlier work and not measured here.",
+        "hik_note": "Same verdict as Hi-K (Questioned). The evidence is indirect: the survey compares water bodies, it does not measure how the two invaders affect each other.",
+        "status": "checked",
+        "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+        "provenance": [
+          {
+            "kind": "text",
+            "page": 14,
+            "section": "Conclusions",
+            "figure_or_table": null,
+            "quote": "The decrease in unionid infestation that accompanied the competitive replacement of zebra with quagga mussels may result in reduced overall impact on unionid community"
+          },
+          {
+            "kind": "figure",
+            "page": 9,
+            "section": "Results",
+            "figure_or_table": "Fig. 2",
+            "quote": "Fig. 2. Infestation of unionids in waterbodies dominated by zebra or quagga mussels."
+          },
+          {
+            "kind": "text",
+            "page": 12,
+            "section": "Discussion",
+            "figure_or_table": null,
+            "quote": "In many waterbodies where both zebra and quagga mussels co-occur, quagga mussels eventually outcompete zebra mussels"
+          }
+        ],
+        "check": {
+          "checked_by": "Hassan Hassanzadeh Aliabadi",
+          "result": "confirmed",
+          "note": "Verified against Burlakova et al. (2014) PDF."
+        }
+      },
+      "causal_graph": {
+        "nodes": [
+          {
+            "id": "quagga",
+            "role": "cause",
+            "label": "Quagga mussel",
+            "column": 0,
+            "row": 0,
+            "construct": "Later invader, now the dominant dreissenid",
+            "indicator": "Quagga-dominated lakes (Erie and Ontario)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Materials and Methods",
+                "figure_or_table": null,
+                "quote": "Quagga mussels were the lake-wide dominant species in benthic dreissenid communities of lakes Erie and Ontario"
+              },
+              {
+                "kind": "table",
+                "page": 5,
+                "section": "Results (table printed among the Methods pages)",
+                "figure_or_table": "Table 1",
+                "quote": "Table 1. Infestation of unionids by Dreissena spp. in the waterbodies surveyed in 2011–2012."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "id": "zebra",
+            "role": "mechanism",
+            "label": "Zebra mussel",
+            "column": 0,
+            "row": 1,
+            "construct": "Earlier invader, fouls unionid shells strongly",
+            "indicator": "Zebra-dominated waters; zebra mussels per host",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Materials and Methods",
+                "figure_or_table": null,
+                "quote": "zebra mussels constituted 90% of Dreissena spp. in Lake St. Clair and the Detroit River"
+              },
+              {
+                "kind": "table",
+                "page": 10,
+                "section": "Results",
+                "figure_or_table": "Table 2",
+                "quote": "Table 2. Numbers and wet weight of all attached dreissenids"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "id": "impact",
+            "role": "effect",
+            "column": 1,
+            "row": 0,
+            "construct": "Impact on native unionid mussels",
+            "indicator": "Share infested, share with past infestation, D/U ratio",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Materials and Methods, Data Analysis",
+                "figure_or_table": null,
+                "quote": "Infestation levels were assessed as the proportion of unionids (1) with live dreissenids on their shells (prevalence of infestation), (2) with past infestation"
+              },
+              {
+                "kind": "figure",
+                "page": 9,
+                "section": "Results",
+                "figure_or_table": "Fig. 2",
+                "quote": "Fig. 2. Infestation of unionids in waterbodies dominated by zebra or quagga mussels."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "id": "host",
+            "role": "moderator",
+            "label": "Host unionid",
+            "column": 1,
+            "row": 1,
+            "construct": "Host traits: species, tribe, life strategy",
+            "indicator": "Groups in two-way ANOSIM; species term in linear models",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 9,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "We found no significant differences among tribes of Unionidae in their infestation by Dreissena across all lakes"
+              },
+              {
+                "kind": "figure",
+                "page": 11,
+                "section": "Results",
+                "figure_or_table": "Fig. 3",
+                "quote": "Fig. 3. Infestation parameters of unionids by species collected from waterbodies dominated by zebra or quagga mussels."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "quagga",
+            "to": "zebra",
+            "sign": "-",
+            "label": "replacement",
+            "tested": false,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 12,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "In many waterbodies where both zebra and quagga mussels co-occur, quagga mussels eventually outcompete zebra mussels"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Introduction",
+                "figure_or_table": null,
+                "quote": "The lower Great Lakes, initially dominated by zebra mussels, have become dominated by quagga mussels since early 2000s"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "from": "zebra",
+            "to": "impact",
+            "sign": "+",
+            "label": "strong fouling",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 11,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "Zebra mussels were found to infest unionids much more frequently and in greater numbers than quagga mussels."
+              },
+              {
+                "kind": "table",
+                "page": 10,
+                "section": "Results",
+                "figure_or_table": "Table 2",
+                "quote": "Table 2. Numbers and wet weight of all attached dreissenids"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "from": "quagga",
+            "to": "impact",
+            "sign": "+",
+            "label": "weak fouling",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 8,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "Only a third of all unionids collected in lakes dominated by quagga mussels (lakes Erie and Ontario) were infested by dreissenids"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Introduction",
+                "figure_or_table": null,
+                "quote": "Quagga mussels with their lower rate of byssal thread production and attachment strength are less likely to resist dislodgment"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          },
+          {
+            "from": "host",
+            "to": "impact",
+            "sign": "0",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 11,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "We found no evidence, however, to suggest a difference in Dreissena infestation among unionid species of different tribes or life strategies."
+              },
+              {
+                "kind": "figure",
+                "page": 11,
+                "section": "Results",
+                "figure_or_table": "Fig. 3",
+                "quote": "Fig. 3. Infestation parameters of unionids by species collected from waterbodies dominated by zebra or quagga mussels."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Burlakova et al. (2014) PDF."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "beggel2016",
+      "short_label": "Beggel et al. 2016",
+      "citation": {
+        "authors": "Beggel S et al.",
+        "year": 2016,
+        "title": "Synergistic impacts by an invasive amphipod and an invasive fish explain native gammarid extinction",
+        "journal": "BMC Ecology",
+        "locator": "16:32",
+        "doi": "10.1186/s12898-016-0088-6",
+        "licence": "CC BY"
+      },
+      "hik": {
+        "row": 207,
+        "stand_of_hypothesis": "Supported",
+        "type_of_interaction": "A = B",
+        "ecological_level_of_evidence": "Individual",
+        "lab_enclosure_field": "Lab",
+        "outcome_of_interaction": "Impact"
+      },
+      "values": {
+        "h_definition": {
+          "value": "The paper uses the term for synergistic effects of several invasive species that can speed up the loss of biodiversity, at the scale of the ecosystem. Its working version: the joint impact of two invaders on a native species is greater than their separate effects.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "synergistic effects of multiple invasive species can potentially accelerate biodiversity loss and may enforce further homogenization of biological communities"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "the term “invasional meltdown” has been proposed for such interaction on an ecosystem scale"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "a synergistic impact of invasive species with distinct foraging strategies can be greater than the independent effects of the single species"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_statement": {
+          "value": "Two hypotheses: (i) the invasive fish prefers native amphipods as prey, and (ii) the invasive amphipod D. villosus raises the predation risk of the native G. pulex, through interference competition and better predator avoidance.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "there is a feeding preference in N. melanostomus towards indigenous amphipod species explaining their massive declines in nature"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "(ii) D. villosus can increase the relative predation risk of G. pulex by interference competition and a more effective predator avoidance"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_cause": {
+          "value": "Two invaders acting together: predation by the invasive fish (round goby) and the presence of the invasive amphipod D. villosus next to the native amphipod.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "the interrelations between the invasive amphipod Dikerogammarus villosus and the invasive fish species Neogobius melanostomus in their effects on the native amphipod Gammarus pulex"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "(iii) to test how potential interactions affect predation by N. melanostomus, as synergistic impact in native species displacement"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_effect": {
+          "value": "Impact on a native species: higher predation risk for the native amphipod G. pulex, up to its displacement or extinction.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "We hypothesized selective predation by the fish as a driver for displacement of native species resulting in potential extinction of G. pulex"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_direction": {
+          "value": "Tested one-way: both invaders act on the native, and D. villosus strengthens the effect of the fish. The conclusions go further and say the two invaders help each other. The experiments do not measure that.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Background",
+              "figure_or_table": null,
+              "quote": "(ii) D. villosus can increase the relative predation risk of G. pulex by interference competition and a more effective predator avoidance"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "Previous invasions of D. villosus thus likely facilitate the rapid range expansion of N. melanostomus"
+            },
+            {
+              "kind": "text",
+              "page": 12,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "by mutually and synergistically facilitating their invasive potentials, thus promoting further range expansion of both species"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_scope": {
+          "value": "Measured on individuals: prey animals eaten in aquarium trials of 3 hours. The claim is then carried up to the ecosystem, the upper Danube River.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Test duration of each trial was 3 h."
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "The results of this study are thus in line with processes described as “invasional meltdown” on the scale of ecosystems"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "Such an invasional meltdown supposedly still seems to occur in the upper Danube River to date [8]."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "h_comparison": {
+          "value": "The native alone with the fish (single species tank, 40 G. pulex) against the native together with D. villosus and the fish (mixed tank, 20 + 20), each with and without shelter. Tanks without the fish give the background mortality.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial)"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "test for gammarid mortality without the presence of N. melanostomus"
+            },
+            {
+              "kind": "table",
+              "page": 5,
+              "section": "Results",
+              "figure_or_table": "Table 2",
+              "quote": "Table 2 Relative comparison of amphipod losses found after 3 h under experimental conditions without N. melanostomus presence"
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added Table 2 as the source of the background mortality. Value unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "o_method": {
+          "value": "Laboratory experiment in flow-through aquaria: predation trials of 3 hours in a factorial design (species, substratum, single or mixed tank), with control trials without fish and a trial on swimming behaviour.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 5,
+              "section": "Methods, Data analysis",
+              "figure_or_table": null,
+              "quote": "a factorial ANOVA design was chosen, using the factors species (G. pulex, D. villosus), substratum (absence, presence) and trial (single, mixed)"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "The test setup consisted of 14 aquaria"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "o_cause_indicator": {
+          "value": "Set by design: trial type (single species tank with 40 animals, or mixed tank with 20 G. pulex and 20 D. villosus) with the fish present, crossed with substratum (pebbles present or absent).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial)"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Each aquarium was filled with 1.5 L of pebbles (16–32 mm) as substratum (“substratum present”) or kept without substratum"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "o_effect_indicator": {
+          "value": "Share of each amphipod species eaten in 3 hours (percent of individuals consumed). Also Manly's selectivity index for prey choice, and the number of amphipods swimming freely for behaviour.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Methods, Data analysis",
+              "figure_or_table": null,
+              "quote": "consumption ratios were used as dataset"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "The remaining living and dead amphipods in each aquarium were counted."
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Methods, Data analysis",
+              "figure_or_table": null,
+              "quote": "Selectivity of goby predation was evaluated using Manly’s selectivity index α"
+            },
+            {
+              "kind": "figure",
+              "page": 7,
+              "section": "Results",
+              "figure_or_table": "Fig. 2",
+              "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+            },
+            {
+              "kind": "figure",
+              "page": 9,
+              "section": "Results (figure printed among the Discussion pages)",
+              "figure_or_table": "Fig. 4",
+              "quote": "Fig. 4 Prey selectivity of N. melanostomus."
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added Fig. 4 as a source for the selectivity index. Value unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "o_test": {
+          "value": "Factorial ANOVA on aligned-rank-transformed consumption of G. pulex, with the factors trial (single or mixed) and substratum. Then one-way ANOVAs of single against mixed tanks, with and without substratum. Repeated-measures ANOVA inside mixed tanks.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 5,
+              "section": "Methods, Data analysis",
+              "figure_or_table": null,
+              "quote": "We applied an aligned rank transformation procedure by Wobbrock et al. [35]"
+            },
+            {
+              "kind": "text",
+              "page": 5,
+              "section": "Methods, Data analysis",
+              "figure_or_table": null,
+              "quote": "one-way ANOVAs were conducted to compare differences in single vs. mixed trials with and without substratum separately"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "Table 3 Comparison of predation rates of N. melanostomus on Gammarus pulex based on factorial ANOVA"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "c_habitat": {
+          "value": "Laboratory aquaria with flowing well water, with or without pebbles as shelter. The system the claim is about is the upper Danube River.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "The test setup consisted of 14 aquaria (40 × 25 × 25 cm) individually supplied with a constant water flow(-through) of 0.8 L min−1"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "the decline of the native gammarid fauna in the upper Danube River and elsewhere"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "c_species": {
+          "value": "Invaders: the amphipod Dikerogammarus villosus and the fish Neogobius melanostomus (round goby). Native: the amphipod Gammarus pulex, collected from a tributary and never exposed to the other two before.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "the interrelations between the invasive amphipod Dikerogammarus villosus and the invasive fish species Neogobius melanostomus in their effects on the native amphipod Gammarus pulex"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "we collected them from a small headwater tributary of the Danube River system, the Moosach River"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "were completely “naïve” to the other test species"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "c_location": {
+          "value": "Europe, Germany: animals from the upper Danube River (Bad Abbach, Kelheim) and the Moosach River (Freising). Experiments in the laboratory in August and September 2012.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Neogobius melanostomus were collected by electrofishing in the upper Danube River (Bad Abbach, Germany"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Test species collection and experimental testing was conducted in August and September 2012."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "c_conditions": {
+          "value": "Shelter decides the result: D. villosus raises predation on the native only when substratum is present. Swimming activity and body size also matter: the native swims more, and with larger D. villosus the selectivity index is no longer significant. The sex of the fish made no difference (Fig. 1).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "a significant difference could be observed in the presence of substratum between single and mixed species trials"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "Gammarus pulex was about three to four times more active in terms of individuals swimming freely in the water-column"
+            },
+            {
+              "kind": "text",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "no significant preference was evident from the selectivity index observed for in the different size-class trials"
+            },
+            {
+              "kind": "figure",
+              "page": 8,
+              "section": "Results",
+              "figure_or_table": "Fig. 3",
+              "quote": "Fig. 3 Predation of N. melanostomus within a 3 h time-period on G."
+            },
+            {
+              "kind": "figure",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Fig. 1",
+              "quote": "No differences between female (white) and male (grey)"
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added the sex of the fish (Fig. 1) and the figure for the trials with larger D. villosus (Fig. 3)."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "e_result": {
+          "value": "For the native G. pulex the main effect of trial (alone or with D. villosus) is not significant (p = 0.112, Table 3). Substratum is significant (p = 0.001), and so is the interaction trial x substratum (text: p = 0.03; Table 3: p = 0.016). With shelter the fish ate 8.6% of G. pulex in single tanks and 27.3% in mixed tanks (p < 0.001). Without shelter the difference (37% and 58.2%) is not significant (Fig. 2). The invader D. villosus was also eaten more in mixed tanks: 2.3% against 6.8% with shelter (p = 0.03), and the main effect of trial is significant for it (p = 0.011, Table 4). Offered alone, the native was eaten more than the invader (Table 5). Single tanks held 40 animals of one species and mixed tanks 20 of each, so the percentages rest on different numbers of prey.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "Table 3 Comparison of predation rates of N. melanostomus on Gammarus pulex based on factorial ANOVA"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "7284.869 1 7284.869 2.565 0.112"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "29647.329 1 29647.329 12.256 0.001"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": "Table 3",
+              "quote": "20296.829 1 20296.829 6.031 0.016"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "No significant effects of the main factor trial were observed"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "a significant interaction between the factors substratum and trial was evident (F(1,100) = 6.03, p = 0.03)"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "Gobies consumed 8.6 ± 12.8 (mean ± SD) percent of G. pulex in single trials and 27.3 ± 18.2 percent of G. pulex when held"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "without substratum, no statistically significant difference was evident between single and mixed trials"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "Neogobius melanostomus consumed 37 ± 14.7 (mean ± SD) and 58.2 ± 24.9 % of G. pulex, respectively."
+            },
+            {
+              "kind": "figure",
+              "page": 7,
+              "section": "Results",
+              "figure_or_table": "Fig. 2",
+              "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial)"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "between single and mixed species trials (F(1, 69) = 22.05, p < 0.001)"
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "In the presence of substratum as shelter single and mixed trials were significantly different (F(1,34) = 5.12, p = 0.03)."
+            },
+            {
+              "kind": "text",
+              "page": 6,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "N. melanostomus consumed 2.3 ± 3.5 percent of D. villosus in single and 6.8 ± 7.6 in mixed trials."
+            },
+            {
+              "kind": "table",
+              "page": 7,
+              "section": "Results",
+              "figure_or_table": "Table 4",
+              "quote": "20544.067 1 20544.067 6.881 0.011"
+            },
+            {
+              "kind": "table",
+              "page": 7,
+              "section": "Results",
+              "figure_or_table": "Table 5",
+              "quote": "59950.019 1 59950.019 59.165 p < 0.001"
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added the result for the invader D. villosus (page 6 and Table 4), the one-way test with shelter (p < 0.001) and the comparison of the two species alone (Table 5)."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        },
+        "e_conclusion": {
+          "value": "The authors read the result as evidence for a synergistic impact of the two invaders on the native, and as in line with invasional meltdown at the scale of ecosystems. They add that the earlier invasion of D. villosus probably helped the fish to spread.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "The results of this study provide evidence for synergistic effects of the two invasive Ponto-Caspian species on the native amphipod"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "The results of this study are thus in line with processes described as “invasional meltdown” on the scale of ecosystems"
+            },
+            {
+              "kind": "text",
+              "page": 11,
+              "section": "Conclusions",
+              "figure_or_table": null,
+              "quote": "Previous invasions of D. villosus thus likely facilitate the rapid range expansion of N. melanostomus"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Beggel et al. (2016) PDF."
+          }
+        }
+      },
+      "our_reading": {
+        "evidence": "neutral",
+        "stand": "Undecided",
+        "value": "With shelter, the fish ate about three times the share of both amphipods in mixed tanks: the native G. pulex (8.6% to 27.3%) and the invader D. villosus (2.3% to 6.8%). Mixing raised predation on both species, and the study cannot show why. Halving each species' starting count from 40 (single tanks) to 20 (mixed tanks) inflates percentages whenever the fish eats a similar number of prey: without shelter, total prey eaten stayed flat (14.8 vs 14.9), whereas with shelter actual counts still rose from about 3.4 to 5.5 G. pulex and 0.9 to 1.4 D. villosus. The help between the two invaders that a meltdown needs is inferred, not measured.",
+        "hik_note": "Differs from Hi-K (Supported). Hi-K codes the outcome as Impact, and with shelter the impact on the native does rise clearly (p < 0.001). Our reading is narrower because the fish also ate more of the invader, and because no test covers the link between the two invaders.",
+        "status": "checked",
+        "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+        "provenance": [
+          {
+            "kind": "text",
+            "page": 6,
+            "section": "Results",
+            "figure_or_table": null,
+            "quote": "Gobies consumed 8.6 ± 12.8 (mean ± SD) percent of G. pulex in single trials and 27.3 ± 18.2 percent of G. pulex when held"
+          },
+          {
+            "kind": "text",
+            "page": 6,
+            "section": "Results",
+            "figure_or_table": null,
+            "quote": "between single and mixed species trials (F(1, 69) = 22.05, p < 0.001)"
+          },
+          {
+            "kind": "text",
+            "page": 6,
+            "section": "Results",
+            "figure_or_table": null,
+            "quote": "N. melanostomus consumed 2.3 ± 3.5 percent of D. villosus in single and 6.8 ± 7.6 in mixed trials."
+          },
+          {
+            "kind": "table",
+            "page": 7,
+            "section": "Results",
+            "figure_or_table": "Table 4",
+            "quote": "20544.067 1 20544.067 6.881 0.011"
+          },
+          {
+            "kind": "text",
+            "page": 3,
+            "section": "Methods",
+            "figure_or_table": null,
+            "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial)"
+          },
+          {
+            "kind": "text",
+            "page": 11,
+            "section": "Conclusions",
+            "figure_or_table": null,
+            "quote": "Previous invasions of D. villosus thus likely facilitate the rapid range expansion of N. melanostomus"
+          }
+        ],
+        "ai_review": {
+          "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+          "change": "Rewrote the reading. The draft said the support rests on one interaction term; with shelter a separate test is also significant (p < 0.001). Added that the invader was eaten more as well. Changed evidence from mixed to neutral, because no result runs against the hypothesis."
+        },
+        "check": {
+          "checked_by": "Hassan Hassanzadeh Aliabadi",
+          "result": "corrected",
+          "note": "Verified against Beggel et al. (2016) PDF and refined the 40 vs 20+20 count vs percentage explanation."
+        }
+      },
+      "causal_graph": {
+        "nodes": [
+          {
+            "id": "goby",
+            "role": "cause",
+            "label": "Round goby",
+            "column": 0,
+            "row": 0,
+            "construct": "Invasive predator that prefers the native prey",
+            "indicator": "Fish in the tank (control trials: no fish)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Background",
+                "figure_or_table": null,
+                "quote": "selective predation of N. melanostomus on native and non-native amphipods was investigated in controlled experiments"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "test for gammarid mortality without the presence of N. melanostomus"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "id": "dv",
+            "role": "cause",
+            "label": "D. villosus",
+            "column": 0,
+            "row": 1,
+            "construct": "Invasive competitor of the native amphipod",
+            "indicator": "Mixed tank (20 + 20) or single tank (40 G. pulex)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Background",
+                "figure_or_table": null,
+                "quote": "(ii) to determine potential interaction between invasive D. villosus and native G. pulex"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "Aquaria were stocked with 40 individuals of the same amphipod species (single species trial) or 20 each from both species (mixed species trial)"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "id": "synergy",
+            "role": "interaction",
+            "column": 1,
+            "row": 0,
+            "construct": "Both invaders act together on the native",
+            "indicator": "Single against mixed tank; trial x substratum in the ANOVA",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Background",
+                "figure_or_table": null,
+                "quote": "(iii) to test how potential interactions affect predation by N. melanostomus, as synergistic impact in native species displacement"
+              },
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": "Table 3",
+                "quote": "20296.829 1 20296.829 6.031 0.016"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "id": "activity",
+            "role": "mechanism",
+            "column": 1,
+            "row": 1,
+            "construct": "Exposure of the native: swimming in open water",
+            "indicator": "Free-swimming animals per minute (single species tanks)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "counting of amphipods swimming freely in the water column"
+              },
+              {
+                "kind": "figure",
+                "page": 10,
+                "section": "Results (figure printed among the Discussion pages)",
+                "figure_or_table": "Fig. 5",
+                "quote": "Fig. 5 Mean number (± SD) of individual amphipods swimming actively in the water column"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "id": "loss",
+            "role": "effect",
+            "column": 2,
+            "row": 0,
+            "construct": "Loss of the native G. pulex to predation",
+            "indicator": "Percent of G. pulex eaten in 3 hours",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "the amount of G. pulex consumed by N. melanostomus"
+              },
+              {
+                "kind": "figure",
+                "page": 7,
+                "section": "Results",
+                "figure_or_table": "Fig. 2",
+                "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "id": "shelter",
+            "role": "moderator",
+            "column": 2,
+            "row": 1,
+            "construct": "Habitat structure (shelter)",
+            "indicator": "Pebbles as substratum: present or absent",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "Each aquarium was filled with 1.5 L of pebbles (16–32 mm) as substratum (“substratum present”) or kept without substratum"
+              },
+              {
+                "kind": "text",
+                "page": 1,
+                "section": "Abstract",
+                "figure_or_table": null,
+                "quote": "resulting in a threefold decrease in amphipods consumed with shelter habitat structures provided"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "goby",
+            "to": "synergy",
+            "sign": "+",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 7,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "round gobies clearly preferred G. pulex as prey"
+              },
+              {
+                "kind": "figure",
+                "page": 7,
+                "section": "Results",
+                "figure_or_table": "Fig. 2",
+                "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "dv",
+            "to": "synergy",
+            "sign": "+",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 1,
+                "section": "Abstract",
+                "figure_or_table": null,
+                "quote": "the presence of D. villosus significantly increased the vulnerability of G. pulex to fish predation"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "synergy",
+            "to": "loss",
+            "sign": "+",
+            "label": "with shelter",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "a significant difference could be observed in the presence of substratum between single and mixed species trials"
+              },
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "Gobies consumed 8.6 ± 12.8 (mean ± SD) percent of G. pulex in single trials and 27.3 ± 18.2 percent of G. pulex when held"
+              },
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": "Table 3",
+                "quote": "20296.829 1 20296.829 6.031 0.016"
+              },
+              {
+                "kind": "figure",
+                "page": 7,
+                "section": "Results",
+                "figure_or_table": "Fig. 2",
+                "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "synergy",
+            "to": "loss",
+            "sign": "0",
+            "label": "no shelter",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "without substratum, no statistically significant difference was evident between single and mixed trials"
+              },
+              {
+                "kind": "figure",
+                "page": 7,
+                "section": "Results",
+                "figure_or_table": "Fig. 2",
+                "quote": "Fig. 2 Predation of N. melanostomus on amphipods within a 3 h time-period"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "shelter",
+            "to": "loss",
+            "sign": "-",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "The main factor substratum had significant effects on the amount of G. pulex consumed by N. melanostomus"
+              },
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results",
+                "figure_or_table": "Table 3",
+                "quote": "29647.329 1 29647.329 12.256 0.001"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "dv",
+            "to": "activity",
+            "sign": "+",
+            "tested": false,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 9,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "the presence of D. villosus can lead to an increased number of G. pulex swimming freely in the water column, indicating interference competition"
+              },
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "this experiment was not conducted for a mixed species setup"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "activity",
+            "to": "loss",
+            "sign": "+",
+            "tested": false,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 9,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "D. villosus faced a lower predation risk against N. melanostomus due to a relatively lower swimming activity as compared to G. pulex"
+              },
+              {
+                "kind": "figure",
+                "page": 10,
+                "section": "Results (figure printed among the Discussion pages)",
+                "figure_or_table": "Fig. 5",
+                "quote": "Fig. 5 Mean number (± SD) of individual amphipods swimming actively in the water column"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          },
+          {
+            "from": "dv",
+            "to": "goby",
+            "sign": "+",
+            "label": "spread",
+            "tested": false,
+            "status": "checked",
+            "drafted_by": "AI: Claude Opus 5.5 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 11,
+                "section": "Conclusions",
+                "figure_or_table": null,
+                "quote": "Previous invasions of D. villosus thus likely facilitate the rapid range expansion of N. melanostomus"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Beggel et al. (2016) PDF."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "wundrow2012",
+      "short_label": "Wundrow et al. 2012",
+      "citation": {
+        "authors": "Wundrow EJ et al.",
+        "year": 2012,
+        "title": "Facilitation and competition among invasive plants: a field experiment with alligatorweed and water hyacinth",
+        "journal": "PLoS ONE",
+        "locator": "7(10): e48444",
+        "doi": "10.1371/journal.pone.0048444",
+        "licence": "CC BY"
+      },
+      "hik": {
+        "row": 119,
+        "stand_of_hypothesis": "Undecided",
+        "type_of_interaction": "A = B",
+        "ecological_level_of_evidence": "Individual/Population",
+        "lab_enclosure_field": "Field",
+        "outcome_of_interaction": "Survival, Growth and or Reproduction/Abundance and or Density"
+      },
+      "values": {
+        "h_definition": {
+          "value": "Strict. The paper separates three kinds of facilitation among non-native species: simple facilitation (one helps another), mutual facilitation (they help each other) and invasional meltdown. The first two are population processes. It is a meltdown only when positive interactions reach the community level and speed up the replacement of native communities.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "Three types of facilitation among non-native species have now been described: simple facilitation, mutual facilitation, and invasional meltdown"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "These types of facilitation are population processes and are not referred to as a meltdown until they become community level processes"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "An invasional meltdown is defined by positive interactions between invasive species in which the net effect of interactions leads to an accelerating"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_statement": {
+          "value": "An open question, not a one-sided prediction: does the presence of one exotic plant make later invasion by another exotic plant more likely, less likely, or neither? The paper names two possible paths: alligatorweed anchors the floating plants (simple facilitation), and the floating plants in turn help alligatorweed mats to expand (mutual facilitation).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "whether presence of one exotic species made subsequent invasions by other exotic species more likely, less likely, or if it had no effect"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "Alligatorweed may facilitate water hyacinth and water lettuce invasion (simple facilitation)"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "facilitation of alligatorweed invasion by water hyacinth and water lettuce (mutual facilitation) if alligatorweed mats then expand"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_cause": {
+          "value": "Presence of an exotic plant of the other growth form: rooted alligatorweed for the floating plants, and floating water hyacinth (with water lettuce) for alligatorweed.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "the presence or absence of one plant functional group altered the likelihood of invasion or the intensity of invasion"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_effect": {
+          "value": "Invasion success of the other exotic plant, split into two stages: establishment of new patches and growth of existing patches.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "We analyzed the establishment of new patches and expansion of existing patches separately"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_direction": {
+          "value": "Both directions are tested, and the paper's definition of meltdown asks for both to be positive. The result is one net positive effect (alligatorweed on water hyacinth) and one net negative effect (water hyacinth on alligatorweed).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "with an overall net positive effect on success of water hyacinth"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "with an overall net negative effect on success of alligatorweed"
+            },
+            {
+              "kind": "text",
+              "page": 5,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "we did not find mutual, strong facilitation consistent with invasional meltdown [20]"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_scope": {
+          "value": "Populations at a very local scale: plant patches in 16 shoreline plots over eight weeks. The paper says a meltdown is a community-level process.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "we established sixteen plots that consisted of three meters of shoreline"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "maintain the treatments throughout the course of the experiment over eight weeks"
+            },
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "Though our results are at a very local scale"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "h_comparison": {
+          "value": "Plots where the other plant group was removed against plots where it was left, in a randomized factorial removal design: nothing removed, alligatorweed removed, floating plants removed, or both removed.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "We assigned each of the sixteen plots to two treatments in a completely randomized, factorial design"
+            },
+            {
+              "kind": "figure",
+              "page": 5,
+              "section": "Results (figure printed on the first Discussion page)",
+              "figure_or_table": "Figure 2",
+              "quote": "in bare shoreline plots (floating and rooted removed) versus plots in which the other functional group was not removed"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "o_method": {
+          "value": "Field removal experiment: exotic plants pulled by hand six times over eight weeks in 16 plots, with the vegetation recorded every seven to ten days. Plus a field survey of 104 shoreline points in October 2008.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "This removal procedure occurred six times"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "community composition every seven to ten days"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "We haphazardly selected 104 points along the shores"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "o_cause_indicator": {
+          "value": "Set by treatment: alligatorweed removed or left, and floating plants (water hyacinth and water lettuce) removed or left.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "for presence of exotic rooted aquatic plants (alligatorweed removal or control)"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "the second treatment was for presence of exotic floating aquatic plants (water hyacinth and water lettuce removal or control)"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "o_effect_indicator": {
+          "value": "Area covered by each species in square metres, from percent cover times the area of the vegetation mat. Establishment is the cover of the response species that came back in plots where it had been removed. Growth is its cover in plots where it had been left.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "we visually estimated the percent cover of alligatorweed, water hyacinth, water lettuce, native plant species"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods, Analysis of Data",
+              "figure_or_table": null,
+              "quote": "Abundances were absolute abundances (square meters)."
+            },
+            {
+              "kind": "figure",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": "Figure 1",
+              "quote": "A) establishment of water hyacinth patches (i.e. the amount of new hyacinth removed in those plots) and B) growth of water hyacinth patches"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "o_test": {
+          "value": "Repeated-measures ANCOVA on square-root-transformed cover with initial abundance as covariate, then adjusted-means contrast tests for establishment and for growth, and Cohen's d for the size of each effect. Survey: chi-square test, correlation and RMA regression.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods, Analysis of Data",
+              "figure_or_table": null,
+              "quote": "We used repeated measures ANCOVA to examine the effects of our treatments on the abundances"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods, Analysis of Data",
+              "figure_or_table": null,
+              "quote": "We calculated effect sizes using Cohen’s d, to determine the net effect (facilitative or antagonistic)"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results (table printed among the Discussion pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Table 1. Effects of treatments on plant cover."
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "c_habitat": {
+          "value": "Upper tidal region of a bayou: shoreline and open water with mats of exotic aquatic plants. The water level changes by more than a metre within a month.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "We conducted this experiment in the upper tidal region of Armand Bayou in Pasadena, TX"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "the water level fluctuates more than a meter within a month due to tides, rainfall, and prevailing winds"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "c_species": {
+          "value": "Three exotic aquatic plants from South America: alligatorweed (Alternanthera philoxeroides, rooted), water hyacinth (Eichhornia crassipes, free-floating) and water lettuce (Pistia stratiotes, free-floating). Native plants were recorded too: their cover showed no main effect of treatment, but it varied with treatment over time.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Introduction",
+              "figure_or_table": null,
+              "quote": "Native to South America, alligatorweed [Alternanthera philoxeroides (Mart.) Griseb.], water hyacinth [Eichhornia crassipes (Mart.) Solms-Laubach], and water lettuce (Pistia stratiotes L.)"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The abundances of native species varied significantly with the interaction of treatment and time."
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results (table printed among the Discussion pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Treatment 3 16.39 0.0310 5.45 0.0153 0.92 0.4614 0.86 0.4909 2.25 0.1396"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "c_location": {
+          "value": "North America: Armand Bayou in Pasadena, Texas, USA. Experiment set up in September 2007, survey in October 2008.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "We conducted this experiment in the upper tidal region of Armand Bayou in Pasadena, TX"
+            },
+            {
+              "kind": "text",
+              "page": 2,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "In September 2007, we established sixteen plots"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods",
+              "figure_or_table": null,
+              "quote": "In October 2008, we conducted an additional field survey"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "c_conditions": {
+          "value": "The life stage decides the sign: alligatorweed lowers the establishment of water hyacinth but raises its growth. Growth form matters too: the shorter water lettuce did not respond. The authors add that the scale is very local and that the functional groups were not replicated.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "quantifying the effects of species interactions across multiple life stages appears necessary to determine the overall direction (positive, negative, or null) of the interaction"
+            },
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "the lack of a significant response of water lettuce, which is far shorter than hyacinth, to alligatorweed presence"
+            },
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "we do not have replication within functional groups"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "e_result": {
+          "value": "Alligatorweed lowered the establishment of new water hyacinth patches but raised the growth of existing ones, and the positive effect was the larger one (Cohen's d -2.70 against +3.76): a net positive effect on water hyacinth. Water hyacinth and water lettuce did not change the establishment of alligatorweed but lowered its growth (d +0.64 against -2.53): a net negative effect on alligatorweed (Table 1, Figures 1 and 2). Native plant cover showed no main effect of treatment (p = 0.4909), but it changed with treatment over time (p = 0.0401, Table 1); the Methods text says there was no such effect. In the survey the two species occurred independently of each other (p = 0.52). Where both occurred, their abundances were positively correlated, with water hyacinth the more abundant (Figure 3).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "Establishment of water hyacinth was lower in plots with alligatorweed (Table 1, Fig. 1A, 2A)"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "the growth of water hyacinth patches was greater in plots where alligatorweed was present"
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "was not as large as its positive effect on hyacinth patch growth (Cohen’s d = +3.76)"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "not depend on water hyacinth and water lettuce presence (Table 1, Fig. 1C, 2A)"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "the growth of alligatorweed patches was significantly lower when water hyacinth was present"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The weak relationship between hyacinth and lettuce presence and alligatorweed establishment (Cohen’s d = +0.64)"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "with an overall net positive effect on success of water hyacinth"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "with an overall net negative effect on success of alligatorweed"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results (table printed among the Discussion pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Table 1. Effects of treatments on plant cover."
+            },
+            {
+              "kind": "figure",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": "Figure 1",
+              "quote": "Figure 1. Effects of removal treatments on establishment and abundance."
+            },
+            {
+              "kind": "figure",
+              "page": 5,
+              "section": "Results (figure printed on the first Discussion page)",
+              "figure_or_table": "Figure 2",
+              "quote": "Figure 2. Dependence of establishment and patch growth on the presence of another species."
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "significantly, positively correlated in plots in which both species occurred (r = +0.389, p = 0.0009, 69 of 104 plots)"
+            },
+            {
+              "kind": "figure",
+              "page": 6,
+              "section": "Results (figure printed among the Discussion pages)",
+              "figure_or_table": "Figure 3",
+              "quote": "The dashed line is the unity line (equal abundances) and the solid line is the RMA regression line"
+            },
+            {
+              "kind": "table",
+              "page": 6,
+              "section": "Results (table printed among the Discussion pages)",
+              "figure_or_table": "Table 1",
+              "quote": "Time*treatment 12 1.18 0.3261 1.23 0.2929 0.49 0.9067 2.07 0.0401 1.01 0.4522"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The abundances of native species varied significantly with the interaction of treatment and time."
+            },
+            {
+              "kind": "text",
+              "page": 3,
+              "section": "Methods, Analysis of Data",
+              "figure_or_table": null,
+              "quote": "either as a main effect or in interaction with time so no contrast tests were performed for these other analyses"
+            },
+            {
+              "kind": "text",
+              "page": 4,
+              "section": "Results",
+              "figure_or_table": null,
+              "quote": "The presences of water hyacinth and alligatorweed were independent (chi-square = 0.42, 1 df, p = 0.52)."
+            }
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Added the result for native plants, with the conflict between Methods and Table 1, and the survey test that the two species occur independently (p = 0.52)."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        },
+        "e_conclusion": {
+          "value": "The authors conclude that this is not an invasional meltdown. They find simple facilitation in one direction and competition in the other, not strong mutual facilitation.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "provenance": [
+            {
+              "kind": "text",
+              "page": 7,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "This implies simple facilitation and competition, respectively, between the invasive plant species that is not suggestive of an invasional meltdown [27]"
+            },
+            {
+              "kind": "text",
+              "page": 1,
+              "section": "Abstract",
+              "figure_or_table": null,
+              "quote": "The negative effect of hyacinth on alligatorweed growth implies competition, not strong mutual facilitation (invasional meltdown), is occurring in this system"
+            },
+            {
+              "kind": "text",
+              "page": 5,
+              "section": "Discussion",
+              "figure_or_table": null,
+              "quote": "we did not find mutual, strong facilitation consistent with invasional meltdown [20]"
+            }
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against Wundrow et al. (2012) PDF."
+          }
+        }
+      },
+      "our_reading": {
+        "evidence": "mixed",
+        "stand": "Undecided",
+        "value": "One direction shows a net positive effect between two invaders (alligatorweed on water hyacinth) and the other a net negative one. So the evidence supports one-way facilitation, but not the mutual, community-level process that the paper defines as meltdown.",
+        "hik_note": "Same verdict as Hi-K (Undecided). Under the paper's own strict definition the answer would be: not a meltdown.",
+        "status": "checked",
+        "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+        "provenance": [
+          {
+            "kind": "text",
+            "page": 1,
+            "section": "Abstract",
+            "figure_or_table": null,
+            "quote": "with an overall net positive effect on success of water hyacinth"
+          },
+          {
+            "kind": "text",
+            "page": 1,
+            "section": "Abstract",
+            "figure_or_table": null,
+            "quote": "with an overall net negative effect on success of alligatorweed"
+          },
+          {
+            "kind": "text",
+            "page": 7,
+            "section": "Discussion",
+            "figure_or_table": null,
+            "quote": "This implies simple facilitation and competition, respectively, between the invasive plant species that is not suggestive of an invasional meltdown [27]"
+          },
+          {
+            "kind": "figure",
+            "page": 5,
+            "section": "Results (figure printed on the first Discussion page)",
+            "figure_or_table": "Figure 2",
+            "quote": "Figure 2. Dependence of establishment and patch growth on the presence of another species."
+          }
+        ],
+        "check": {
+          "checked_by": "Hassan Hassanzadeh Aliabadi",
+          "result": "confirmed",
+          "note": "Verified against Wundrow et al. (2012) PDF."
+        }
+      },
+      "causal_graph": {
+        "nodes": [
+          {
+            "id": "aw",
+            "role": "cause",
+            "label": "Alligatorweed",
+            "column": 0,
+            "row": 0,
+            "construct": "Rooted exotic plant: its presence, and its success",
+            "indicator": "Removed or left; cover in square metres",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Introduction",
+                "figure_or_table": null,
+                "quote": "Alligatorweed tends to form mats than can survive on land and in the water"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "for presence of exotic rooted aquatic plants (alligatorweed removal or control)"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "id": "wh",
+            "role": "cause",
+            "label": "Water hyacinth",
+            "column": 2,
+            "row": 0,
+            "construct": "Floating exotic plant: its presence, and its success",
+            "indicator": "Removed or left with water lettuce; cover (area)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Introduction",
+                "figure_or_table": null,
+                "quote": "Water lettuce and water hyacinth are both free-floating plants that drift by wind and current"
+              },
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "the second treatment was for presence of exotic floating aquatic plants (water hyacinth and water lettuce removal or control)"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "id": "natives",
+            "role": "effect",
+            "label": "Native plants",
+            "column": 1,
+            "row": 1,
+            "construct": "Native plant community (the level of a meltdown)",
+            "indicator": "Cover of native plant species in square metres",
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 1,
+                "section": "Introduction",
+                "figure_or_table": null,
+                "quote": "the net effect of interactions leads to an accelerating replacement of native communities"
+              },
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results (table printed among the Discussion pages)",
+                "figure_or_table": "Table 1",
+                "quote": "Table 1. Effects of treatments on plant cover."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "id": "removal",
+            "role": "cause",
+            "label": "Removal treatment",
+            "column": 0,
+            "row": 1,
+            "construct": "Both plant groups together, not each one alone",
+            "indicator": "One factor with four treatments (ANCOVA)",
+            "status": "checked",
+            "drafted_by": "AI: Claude Opus 5.5 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 2,
+                "section": "Methods",
+                "figure_or_table": null,
+                "quote": "We assigned each of the sixteen plots to two treatments in a completely randomized, factorial design"
+              },
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results (table printed among the Discussion pages)",
+                "figure_or_table": "Table 1",
+                "quote": "Treatment 3 16.39 0.0310 5.45 0.0153 0.92 0.4614 0.86 0.4909 2.25 0.1396"
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          }
+        ],
+        "edges": [
+          {
+            "from": "aw",
+            "to": "wh",
+            "sign": "-",
+            "label": "establishment",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "Establishment of water hyacinth was lower in plots with alligatorweed (Table 1, Fig. 1A, 2A)"
+              },
+              {
+                "kind": "figure",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": "Figure 1",
+                "quote": "Figure 1. Effects of removal treatments on establishment and abundance."
+              },
+              {
+                "kind": "figure",
+                "page": 5,
+                "section": "Results (figure printed on the first Discussion page)",
+                "figure_or_table": "Figure 2",
+                "quote": "Figure 2. Dependence of establishment and patch growth on the presence of another species."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "from": "aw",
+            "to": "wh",
+            "sign": "+",
+            "label": "growth",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 3,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "the growth of water hyacinth patches was greater in plots where alligatorweed was present"
+              },
+              {
+                "kind": "figure",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": "Figure 1",
+                "quote": "Figure 1. Effects of removal treatments on establishment and abundance."
+              },
+              {
+                "kind": "figure",
+                "page": 5,
+                "section": "Results (figure printed on the first Discussion page)",
+                "figure_or_table": "Figure 2",
+                "quote": "Figure 2. Dependence of establishment and patch growth on the presence of another species."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "from": "wh",
+            "to": "aw",
+            "sign": "0",
+            "label": "establishment",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "not depend on water hyacinth and water lettuce presence (Table 1, Fig. 1C, 2A)"
+              },
+              {
+                "kind": "text",
+                "page": 7,
+                "section": "Discussion",
+                "figure_or_table": null,
+                "quote": "it appears to have little to no effect on new establishment by alligatorweed (Fig. 2)"
+              },
+              {
+                "kind": "figure",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": "Figure 1",
+                "quote": "Figure 1. Effects of removal treatments on establishment and abundance."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "from": "wh",
+            "to": "aw",
+            "sign": "-",
+            "label": "growth",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "the growth of alligatorweed patches was significantly lower when water hyacinth was present"
+              },
+              {
+                "kind": "figure",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": "Figure 1",
+                "quote": "Figure 1. Effects of removal treatments on establishment and abundance."
+              },
+              {
+                "kind": "figure",
+                "page": 5,
+                "section": "Results (figure printed on the first Discussion page)",
+                "figure_or_table": "Figure 2",
+                "quote": "Figure 2. Dependence of establishment and patch growth on the presence of another species."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          },
+          {
+            "from": "removal",
+            "to": "natives",
+            "sign": "0",
+            "label": "main effect",
+            "tested": true,
+            "status": "checked",
+            "drafted_by": "AI: Claude Opus 5.5 (Anthropic)",
+            "provenance": [
+              {
+                "kind": "table",
+                "page": 6,
+                "section": "Results (table printed among the Discussion pages)",
+                "figure_or_table": "Table 1",
+                "quote": "Treatment 3 16.39 0.0310 5.45 0.0153 0.92 0.4614 0.86 0.4909 2.25 0.1396"
+              },
+              {
+                "kind": "text",
+                "page": 4,
+                "section": "Results",
+                "figure_or_table": null,
+                "quote": "Natives were independent of sampling period, treatments, and the interaction of initial abundance and sampling period."
+              }
+            ],
+            "check": {
+              "checked_by": "Hassan Hassanzadeh Aliabadi",
+              "result": "confirmed",
+              "note": "Verified against Wundrow et al. (2012) PDF."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

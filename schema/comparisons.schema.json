@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://avtak.github.io/ecoaire-invasional-meltdown/schema/comparisons.schema.json",
+  "title": "Pairwise comparisons of the three studies",
+  "description": "Each pair of studies gets one entry per part of the claim. The app counts the differences from these entries, so the file holds no final label.",
+  "type": "object",
+  "required": ["pairs"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "pairs": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/pair" } }
+  },
+
+  "$defs": {
+    "status": { "enum": ["placeholder", "draft", "checked"] },
+
+    "draftedBy": {
+      "description": "Who wrote the first version of the entry, for example AI: Claude Fable 5.2 (Anthropic) or a person. Leave it out for a placeholder.",
+      "type": "string",
+      "minLength": 1
+    },
+
+    "check": {
+      "description": "Optional record of the hand check of one entry. confirmed = the entry was right. corrected = it was changed during the check. rejected = it does not hold and must be redone.",
+      "type": "object",
+      "required": ["checked_by", "result", "note"],
+      "additionalProperties": false,
+      "properties": {
+        "checked_by": { "type": "string", "minLength": 1 },
+        "result": { "enum": ["confirmed", "corrected", "rejected"] },
+        "note": { "type": "string" }
+      }
+    },
+
+    "aiReview": {
+      "description": "Optional record of a change made by a second AI pass. It is not a hand check: the status stays as it was.",
+      "type": "object",
+      "required": ["by", "change"],
+      "additionalProperties": false,
+      "properties": {
+        "by": { "type": "string", "minLength": 1 },
+        "change": { "description": "What was changed and why.", "type": "string", "minLength": 1 }
+      }
+    },
+
+    "pair": {
+      "type": "object",
+      "required": ["id", "studies", "summary", "status", "differences"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "studies": {
+          "description": "Ids of the two studies, as in studies.json.",
+          "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true, "items": { "type": "string" }
+        },
+        "summary": { "description": "Three lines at most.", "type": "string", "minLength": 1 },
+        "status": { "description": "Status of the summary.", "$ref": "#/$defs/status" },
+        "drafted_by": { "description": "Who drafted the summary.", "$ref": "#/$defs/draftedBy" },
+        "check": { "description": "Hand check of the summary.", "$ref": "#/$defs/check" },
+        "ai_review": { "description": "Change of the summary by a later AI pass.", "$ref": "#/$defs/aiReview" },
+        "differences": {
+          "description": "Exactly one entry per part of the claim. The validator checks that each part appears once.",
+          "type": "array", "minItems": 5, "maxItems": 5, "items": { "$ref": "#/$defs/difference" }
+        }
+      }
+    },
+
+    "difference": {
+      "type": "object",
+      "required": ["dimension", "type", "note", "status", "refs"],
+      "additionalProperties": false,
+      "properties": {
+        "dimension": {
+          "description": "The part of the claim that is compared.",
+          "enum": ["cause", "effect", "direction", "scope", "comparison_group"]
+        },
+        "type": {
+          "description": "meaning = the two claims need different concepts in this part. measurement = same concept, but observed in a different way. none = the two studies agree. Null until filled.",
+          "enum": ["meaning", "measurement", "none", null]
+        },
+        "note": { "type": "string", "minLength": 1 },
+        "status": { "$ref": "#/$defs/status" },
+        "drafted_by": { "$ref": "#/$defs/draftedBy" },
+        "check": { "$ref": "#/$defs/check" },
+        "ai_review": { "$ref": "#/$defs/aiReview" },
+        "refs": {
+          "description": "Matrix cells that back this entry, written as studyId/fieldId. The matrix marks the rows of these cells as different.",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[a-z]+[0-9]{4}/[a-z_]+$" }
+        }
+      },
+      "allOf": [
+        {
+          "description": "An entry that is not a placeholder must have a type.",
+          "if": { "properties": { "status": { "const": "placeholder" } } },
+          "then": { "properties": { "type": { "type": "null" } } },
+          "else": { "properties": { "type": { "type": "string" } } }
+        },
+        {
+          "description": "A meaning or measurement difference must point to at least one matrix cell.",
+          "if": { "properties": { "type": { "enum": ["meaning", "measurement"] } } },
+          "then": { "properties": { "refs": { "minItems": 1 } } }
+        }
+      ]
+    }
+  }
+}

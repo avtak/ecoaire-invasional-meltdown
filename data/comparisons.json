@@ -1,0 +1,344 @@
+{
+  "$schema": "../schema/comparisons.schema.json",
+  "pairs": [
+    {
+      "id": "beggel2016-burlakova2014",
+      "studies": [
+        "beggel2016",
+        "burlakova2014"
+      ],
+      "summary": "Both papers read meltdown as a joint impact of two invaders on a native that is greater than additive. They differ in level (single prey animals, populations in lakes) and in what they compare (one invader against two, zebra-dominated against quagga-dominated waters). Their results point in opposite directions, but that is a difference in evidence, not in meaning.",
+      "status": "checked",
+      "ai_review": {
+        "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+        "change": "Rewrote the summary to match the new types: the papers differ in level and in what they compare. Opposite results count as evidence, not as meaning."
+      },
+      "differences": [
+        {
+          "dimension": "cause",
+          "type": "measurement",
+          "note": "Both take the mix of two invaders in one system as the cause; Beggel sets it by tank type, Burlakova reads it from which species dominates a water body.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "beggel2016/h_cause",
+            "burlakova2014/h_cause",
+            "beggel2016/o_cause_indicator",
+            "burlakova2014/o_cause_indicator"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "effect",
+          "type": "measurement",
+          "note": "Both mean impact on a native species; Beggel counts the percent of native amphipods eaten, Burlakova measures dreissenid infestation on native mussels.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "beggel2016/h_effect",
+            "burlakova2014/h_effect",
+            "beggel2016/o_effect_indicator",
+            "burlakova2014/o_effect_indicator"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "direction",
+          "type": "none",
+          "note": "Both claims run one way, from the invaders to the native, and both papers use the same scale: a joint impact greater or smaller than additive. Beggel reports a greater one, Burlakova a lower one. Opposite results belong to Evidence.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "beggel2016/h_direction",
+            "burlakova2014/h_direction"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Changed the type from meaning to none. The draft counted the opposite results as a difference in meaning."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "scope",
+          "type": "meaning",
+          "note": "Beggel measures single prey animals and carries the claim up to the ecosystem; Burlakova makes a claim about populations and the community of native mussels in a lake region.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "beggel2016/h_scope",
+            "burlakova2014/h_scope"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Removed the duration of the two studies from the note, because it is measurement. Type unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "comparison_group",
+          "type": "meaning",
+          "note": "The two papers ask different questions: Beggel compares one invader with two, Burlakova compares zebra-dominated with quagga-dominated waters. Her three zebra-only lakes are pooled with the zebra-dominated waters, so one invader is never tested against two.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "beggel2016/h_comparison",
+            "burlakova2014/h_comparison"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Fable 5.2 (Anthropic), second pass, and Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Second pass: Rewrote the note. The draft said Burlakova has no group with one invader only; the paper samples three lakes colonized by zebra mussel alone (page 4, Table 1) but pools them with the zebra-dominated waters. Type left unchanged. Third pass: reworded the first sentence to say that the two papers ask different questions. Type left unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "corrected",
+            "note": "Verified against both papers and removed burlakova2014/o_cause_indicator so an Operationalization row does not carry a Meaning difference badge."
+          }
+        }
+      ],
+      "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+      "check": {
+        "checked_by": "Hassan Hassanzadeh Aliabadi",
+        "result": "confirmed",
+        "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+      }
+    },
+    {
+      "id": "wundrow2012-burlakova2014",
+      "studies": [
+        "wundrow2012",
+        "burlakova2014"
+      ],
+      "summary": "Wundrow defines meltdown strictly, as mutual help between invaders that reaches the community level, and measures the success of each invader. Burlakova reads it as a greater-than-additive impact on natives and measures infestation of native mussels. The effect, the direction, the scope and the comparison differ in meaning.",
+      "status": "checked",
+      "ai_review": {
+        "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+        "change": "Added scope to the list of parts that differ in meaning."
+      },
+      "differences": [
+        {
+          "dimension": "cause",
+          "type": "measurement",
+          "note": "Both take the presence of the other invader as the cause; Wundrow sets it by removing plants, Burlakova reads it from which species dominates a water body.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_cause",
+            "burlakova2014/h_cause",
+            "wundrow2012/o_cause_indicator",
+            "burlakova2014/o_cause_indicator"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "effect",
+          "type": "meaning",
+          "note": "Wundrow's effect is the invasion success of the other invader (establishment and growth); Burlakova's effect is the impact on native species.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_effect",
+            "burlakova2014/h_effect",
+            "wundrow2012/h_definition",
+            "burlakova2014/h_definition"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "direction",
+          "type": "meaning",
+          "note": "Wundrow asks for positive effects in both directions between the invaders and tests both; Burlakova makes no claim of help between the invaders and looks one way, from the invaders to the natives.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_direction",
+            "burlakova2014/h_direction"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Rewrote the note so that it compares the claims and not the results. Type unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "scope",
+          "type": "meaning",
+          "note": "Wundrow makes a local claim about plant populations, although the paper says a meltdown is a community-level process; Burlakova makes a claim about the community of native mussels in a lake region.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_scope",
+            "burlakova2014/h_scope"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Removed the size and duration of the two studies from the note, because they are measurement. Type unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "comparison_group",
+          "type": "meaning",
+          "note": "Wundrow compares plots with and without the other invader; Burlakova compares waters dominated by one or the other of the same two invaders. Her three zebra-only lakes are pooled with the zebra-dominated waters, so presence is never tested against absence.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_comparison",
+            "burlakova2014/h_comparison"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Fable 5.2 (Anthropic), second pass",
+            "change": "Rewrote the note. The draft said Burlakova has no group without one of the invaders; the paper samples three lakes colonized by zebra mussel alone (page 4, Table 1) but pools them with the zebra-dominated waters. Type left unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        }
+      ],
+      "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+      "check": {
+        "checked_by": "Hassan Hassanzadeh Aliabadi",
+        "result": "confirmed",
+        "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+      }
+    },
+    {
+      "id": "wundrow2012-beggel2016",
+      "studies": [
+        "wundrow2012",
+        "beggel2016"
+      ],
+      "summary": "Wundrow defines meltdown as mutual help between invaders and measures how each invader does. Beggel reads it as a synergistic impact of two invaders on a native and measures the loss of the native. Both set the presence of a second invader by experiment, so cause and comparison differ only in measurement.",
+      "status": "checked",
+      "differences": [
+        {
+          "dimension": "cause",
+          "type": "measurement",
+          "note": "Both set the presence of a second invader as the cause; Wundrow removes plants in field plots, Beggel stocks single or mixed tanks.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_cause",
+            "beggel2016/h_cause",
+            "wundrow2012/o_cause_indicator",
+            "beggel2016/o_cause_indicator"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "effect",
+          "type": "meaning",
+          "note": "Wundrow's effect is the invasion success of the other invader; Beggel's effect is the loss of a native species.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_effect",
+            "beggel2016/h_effect",
+            "wundrow2012/h_definition",
+            "beggel2016/h_definition"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "direction",
+          "type": "meaning",
+          "note": "Wundrow tests both directions between the two invaders and asks for both to be positive; Beggel tests one direction, from the invaders to the native, and only infers help between the invaders.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_direction",
+            "beggel2016/h_direction"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "scope",
+          "type": "meaning",
+          "note": "Wundrow makes a local claim about plant populations; Beggel measures single prey animals and carries the claim up to the ecosystem.",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_scope",
+            "beggel2016/h_scope"
+          ],
+          "ai_review": {
+            "by": "AI: Claude Opus 5.5 (Anthropic), third pass",
+            "change": "Removed the duration of the two studies from the note, because it is measurement. Type unchanged."
+          },
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        },
+        {
+          "dimension": "comparison_group",
+          "type": "measurement",
+          "note": "Both compare a group with the second invader against a group without it; Wundrow by removal plots, Beggel by single and mixed tanks with different numbers of natives (40 and 20).",
+          "status": "checked",
+          "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+          "refs": [
+            "wundrow2012/h_comparison",
+            "beggel2016/h_comparison"
+          ],
+          "check": {
+            "checked_by": "Hassan Hassanzadeh Aliabadi",
+            "result": "confirmed",
+            "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+          }
+        }
+      ],
+      "drafted_by": "AI: Claude Fable 5.2 (Anthropic)",
+      "check": {
+        "checked_by": "Hassan Hassanzadeh Aliabadi",
+        "result": "confirmed",
+        "note": "Verified against the checked study records and the five-part meaning versus measurement rule."
+      }
+    }
+  ]
+}

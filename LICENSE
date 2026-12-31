@@ -1,0 +1,39 @@
+MIT License (source code)
+
+Copyright (c) 2026 Hassan Hassanzadeh Aliabadi
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Data licence (extracted JSON files in data/)
+
+The structured records in data/studies.json and data/comparisons.json created
+for this repository are licensed under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Third-party quotes and references
+
+Short quotes from the three scientific publications and the Hi Knowledge
+definition remain under the licences of their original sources:
+- Burlakova LE et al. (2014), PLoS ONE 9(12): e114926 — Public domain (CC0)
+- Beggel S et al. (2016), BMC Ecology 16:32 — CC BY
+- Wundrow EJ et al. (2012), PLoS ONE 7(10): e48444 — CC BY
+- Hi Knowledge Invasion Biology hypothesis network — https://v2020.hi-knowledge.org/invasion-biology/
